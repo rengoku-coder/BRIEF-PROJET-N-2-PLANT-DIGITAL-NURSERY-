@@ -1,0 +1,41 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #00695C;
+
+}
+
+.navbar {
+    display: flex;
+    gap: 1rem;
+
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+#menu-deroulant a {
+    color: white;
+}
+#menu-deroulant {
+    background-color: #00695C;
+    color: white;
+    border: none;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+
+}
+.page_acceuil {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+.titre-accueil{
+    font-size: 100px;
+}
+.paragraphe-accueil {
+    font-size: 60px;
+}
