@@ -1,3 +1,4 @@
+
 header {
     display: flex;
     justify-content: space-between;
@@ -32,10 +33,69 @@ header {
     align-items: center;
     justify-content: space-between;
     gap: 40px;
+    
+    background-color: #EFFEFF;
 }
 .titre-accueil{
     font-size: 100px;
 }
+.titre-color{
+    color: #FFB300;
+}
 .paragraphe-accueil {
-    font-size: 60px;
+    font-size: 35px;
+}
+.boutton-accueil {
+  display: inline-block;
+  background: #FFB300;
+  color: #0B3B34;               
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 14px 32px;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.carte-image-accueil {
+    border-radius: 25% 10%;
+}
+.page_physiologie {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    
+    background-color: #EFFEFF;
+}
+
+.div-page-physiologie {
+    display: flex;
+    flex-direction: column;
+}
+.page-1{
+    background-color:#00695C;
+    border-radius: 20px;
+    padding:10px;
+    width:22%;
+}
+.titre-page-physiologie{
+    font-size: 100px;
+}
+.paragraphe-page-physiologie{
+    font-size: 35px;
+}
+.boutton-page-physiologie{
+    display: inline-block;
+    background: #FFB300;
+    color: #0B3B34;               
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 14px 32px;
+    border-radius: 999px;
+    text-decoration: none;
+}
+.carte-image-page-physiologie{
+    border-radius: 25% 10%;
 }
