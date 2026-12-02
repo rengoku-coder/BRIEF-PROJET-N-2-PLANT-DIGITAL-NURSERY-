@@ -8,8 +8,7 @@ header {
 
 .navbar {
     display: flex;
-    gap: 1rem;
-
+    gap: 1rem;   
 }
 .navbar a {
     color: white;
@@ -33,7 +32,6 @@ header {
     align-items: center;
     justify-content: space-between;
     gap: 40px;
-    
     background-color: #EFFEFF;
 }
 .titre-accueil{
@@ -46,15 +44,15 @@ header {
     font-size: 35px;
 }
 .boutton-accueil {
-  display: inline-block;
-  background: #FFB300;
-  color: #0B3B34;               
-  font-family: "Poppins", sans-serif;
-  font-weight: 600;
-  font-size: 16px;
-  padding: 14px 32px;
-  border-radius: 999px;
-  text-decoration: none;
+    display: inline-block;
+    background: #FFB300;
+    color: #0B3B34;               
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 14px 32px;
+    border-radius: 999px;
+    text-decoration: none;
 }
 
 .carte-image-accueil {
@@ -78,6 +76,8 @@ header {
     border-radius: 20px;
     padding:10px;
     width:22%;
+    color:#FFF;
+    font-family:"Poppins", sans-serif;
 }
 .titre-page-physiologie{
     font-size: 100px;
@@ -98,4 +98,103 @@ header {
 }
 .carte-image-page-physiologie{
     border-radius: 25% 10%;
+}
+.page-2{
+    background-color:#00695C;
+    border-radius: 20px;
+    padding:10px;
+    width:22%;
+    color:#FFF;
+    font-family:"Poppins", sans-serif;
+}
+.page-parcours {
+    background-color: #EFFEFF;
+    text-align: center;
+}
+.texte-parcours{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+}
+.titre-parcours {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 28px;
+    color: #0B3B34;
+    margin: 0 0 12px;
+}
+.paragraphe-parcours {
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    color: #3D5A55;
+    margin: 0 0 40px;
+}
+.boutton-parcours {
+    display: inline-block;
+    background: #FFB300;
+    color: #0B3B34;               
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 14px 32px;
+    border-radius: 999px;
+    text-decoration: none; 
+    margin:40px 600px;
+}
+.frise-des-etapes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.frise-des-etapes .carte-etape:first-child {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+.carte-etape-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 16px
+}
+.carte-etape-bouton{
+    display:flex;
+    justify-content:center;
+    background: #FFB300;
+    color: #0B3B34;               
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 14px 32px;
+    border-radius: 999px;
+}
+.carte-etape a{
+    text-decoration:none;
+}
+.titre2-color{
+    color: #FFB300;
+}
+.titre-parcours{
+   font-size: 60px; 
+}
+.paragraphe-parcours{
+   font-size: 35px; 
+}
+.titre3-color{
+   color: #FFB300;
+}
+.page-3{
+    background-color:#00695C;
+    border-radius: 20px;
+    padding:10px;
+    width:22%;
+    color:#FFF;
+    font-family:"Poppins", sans-serif;
+
 }
