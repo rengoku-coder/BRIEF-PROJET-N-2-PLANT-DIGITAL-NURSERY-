@@ -247,3 +247,33 @@ header {
 .carte-capteurs:nth-of-type(even) {
   flex-direction: row-reverse;
 }
+.texte-capteurs-3 { flex: 1;}
+.carte-etape-image-tensiomètre{
+    display: block;
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.carte-capteurs:nth-of-type(even) {
+  flex-direction: row-reverse;
+}
+.texte-capteurs-4 { flex: 1;}
+.carte-etape-image-noeud {
+    display: block;
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.texte-capteurs-5 { flex: 1;}
+.carte-etape-image-noeud{
+    display: block;
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
