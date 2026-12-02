@@ -198,3 +198,33 @@ header {
     font-family:"Poppins", sans-serif;
 
 }
+.carte-capteurs {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  margin-bottom: 64px;
+}
+
+.texte-capteurs { flex: 1; }
+.carte-etape-image-sonde { flex: 1; min-width: 0; width: 100%; }
+
+.bouton-capteur{
+   display: inline-block;
+    background: #FFB300;
+    color: #0B3B34;               
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 14px 32px;
+    border-radius: 999px;
+    text-decoration: none; 
+}
+.paragraphe-capteurs{
+    font-size: 25px; 
+}
+.titre-capteurs{
+    font-size: 60px; 
+}
+.nom-capteur{
+    color: #FFB300;
+}
