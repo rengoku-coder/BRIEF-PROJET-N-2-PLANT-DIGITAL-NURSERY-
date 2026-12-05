@@ -277,3 +277,87 @@ header {
     height: auto;
     object-fit: cover;
 }
+.page-4{
+    background-color:#00695C;
+    border-radius: 20px;
+    padding:10px;
+    width:22%;
+    color:#FFF;
+    font-family:"Poppins", sans-serif;
+}
+.texte-sig-drone{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+.titre-sig{
+    font-size: 60px; 
+}
+.paragraphe-sig{
+    font-size: 30px;
+}
+.titre4-color{
+    color: #FFB300;
+}
+.bouton-lire-données{
+    display: inline-block;
+    background: #FFB300;
+    color: #0B3B34;               
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 14px 32px;
+    border-radius: 999px;
+    text-decoration: none;
+    margin-right: 200px
+    }
+.bouton-retour-menu{
+    display: inline-block;
+    background: #8D5A2B;
+    color: #FFB300;               
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 14px 32px;
+    border-radius: 999px;
+    text-decoration: none;
+    margin-left: 200px
+    }
+.bouton-sig{
+    width:99.7%;
+    display:flex;
+    justify-content:center;
+    margin-top: 40px;
+    border:solid;
+    padding-bottom:70px;
+}
+.pied-page{
+    background-color:#00695C;
+    display:flex;
+    justify-content:space-between;
+    color:#FFF;
+    padding:20px;
+
+}
+.footer-bouton{
+    display: inline-block;
+    background: #FFB300;
+    color: #0B3B34;               
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 14px 32px;
+    border-radius: 999px;
+    text-decoration: none;
+    margin-right: 4px
+}
+.carte-SIG{
+    width:100%;
+}
+.span-footer{
+    color: #FFB300;
+}
+main{
+    background-color: #EFFEFF;
+}
